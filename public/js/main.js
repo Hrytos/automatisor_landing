@@ -143,6 +143,44 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  // Pricing "qualified opportunities per month" slider: maps range index to label.
+  document.querySelectorAll('[data-opps-slider]').forEach((slider) => {
+    const range = slider.querySelector('[data-opps-range]');
+    const output = slider.querySelector('[data-opps-value]');
+    const ticks = slider.querySelectorAll('.opps-slider-ticks span');
+    if (!range || !output) return;
+    const labels = Array.from(ticks, (t) => t.textContent);
+    const update = () => {
+      const i = Number(range.value);
+      output.textContent = labels[i];
+      range.setAttribute('aria-valuetext', labels[i]);
+      range.style.setProperty('--fill', `${(i / (labels.length - 1)) * 100}%`);
+      ticks.forEach((t, j) => t.classList.toggle('is-active', j === i));
+      // Plan cards list the slider stops they match in data-highlight-stops
+      // (e.g. "0" = I want to try first, "1,2,3" = 1-3 / 4-6 / 7-10).
+      document.querySelectorAll('[data-highlight-stops]').forEach((card) => {
+        const stops = card.dataset.highlightStops.split(',').map(Number);
+        card.classList.toggle('is-highlighted', stops.includes(i));
+      });
+      // Tiered cards (data-opps-tiers, keyed by slider label) swap their promise,
+      // price and facility count. "I want to try first" has no tier,
+      // so the card falls back to data-opps-default-tier.
+      document.querySelectorAll('[data-opps-tiers]').forEach((card) => {
+        const tiers = JSON.parse(card.dataset.oppsTiers);
+        const key = tiers[labels[i]] ? labels[i] : card.dataset.oppsDefaultTier;
+        const tier = tiers[key];
+        if (!tier) return;
+        card.querySelectorAll('[data-opps-promise]').forEach((el) => {
+          el.textContent = `${key} qualified ${key === '1' ? 'opportunity' : 'opportunities'}/month`;
+        });
+        card.querySelectorAll('[data-opps-price]').forEach((el) => { el.textContent = tier.price; });
+        card.querySelectorAll('[data-opps-facilities]').forEach((el) => { el.textContent = tier.facilities; });
+      });
+    };
+    range.addEventListener('input', update);
+    update();
+  });
+
   // Header "Solutions" dropdown: toggles on click, closes on outside click or Escape.
   document.querySelectorAll('.nav-dropdown').forEach((dropdown) => {
     const trigger = dropdown.querySelector('.nav-dropdown-trigger');

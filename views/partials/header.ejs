@@ -61,7 +61,7 @@
             <ul class="nav-panel-list">
               <li><a href="/ideal-facility-profile"><span class="nav-panel-item-title">Ideal Facility Profile</span><span class="nav-panel-item-desc">Defines what a good-fit facility for you looks like & finds them</span></a></li>
               <li><a aria-disabled="true"><span class="nav-panel-item-title">Solution Fitment</span><span class="nav-panel-item-desc">Analayses your solutions to recommend good-fits, insert success stories into campaigns & personify brand tone</span></a></li>
-              <li><a aria-disabled="true"><span class="nav-panel-item-title">Pipeline Desk</span><span class="nav-panel-item-desc">Recommends actions to build your pipeline. Your personal prospecting coach. Always on - 24x7</span></a></li>
+              <li><a aria-disabled="true"><span class="nav-panel-item-title">PipeGen Desk</span><span class="nav-panel-item-desc">Recommends actions to build your pipeline. Your personal prospecting coach. Always on - 24x7</span></a></li>
             </ul>
           </div>
         </div>
@@ -73,7 +73,7 @@
     <% if (typeof showHeaderActions === 'undefined' || showHeaderActions) { %>
     <div class="header-actions">
       <a href="https://app.automatisor.com/auth" class="btn btn-ghost btn-sm header-login">Log in</a>
-      <a href="<%= headerCtaText === 'Start Free Trial' ? '/free-trial' : 'https://app.automatisor.com/' %>" class="btn btn-light btn-sm header-cta"><%= headerCtaText %></a>
+      <a href="<%= headerCtaText === 'Try Automatisor' ? '/free-trial' : 'https://app.automatisor.com/' %>" class="btn btn-light btn-sm header-cta"><%= headerCtaText %></a>
       <button type="button" class="mobile-menu-trigger" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
         <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path d="M2 5h14M2 9h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
@@ -84,7 +84,7 @@
   </div>
   <% if (typeof showHeaderActions === 'undefined' || showHeaderActions) { %>
   <div class="mobile-nav" id="mobile-nav" hidden>
-    <a href="<%= headerCtaText === 'Start Free Trial' ? '/free-trial' : 'https://app.automatisor.com/' %>" class="btn btn-light mobile-nav-cta"><%= headerCtaText %></a>
+    <a href="<%= headerCtaText === 'Try Automatisor' ? '/free-trial' : 'https://app.automatisor.com/' %>" class="btn btn-light mobile-nav-cta"><%= headerCtaText %></a>
 
     <div class="mobile-nav-section">
       <button type="button" class="mobile-nav-section-trigger" aria-expanded="false" aria-controls="mobile-nav-solutions">

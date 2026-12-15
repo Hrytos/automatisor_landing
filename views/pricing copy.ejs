@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pricing — Automatisor</title>
+<meta name="description" content="Simple, transparent pricing for Automatisor — warehouse intelligence for customer acquisition." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/styles.css" />
+<link rel="icon" href="/images/headerlogo.svg" type="image/svg+xml">
+<%- include('partials/analytics') %>
+</head>
+<body>
+
+<div class="bg-grid" aria-hidden="true"></div>
+
+<%- include('partials/header', { showProductLink: false, headerCtaText: 'Start Free Trial' }) %>
+
+<main data-audience="leadgen">
+
+
+  <video class="main-bg-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+    <source src="/images/herobgvideo.mp4" type="video/mp4">
+  </video>
+  <div class="main-bg-video-overlay" aria-hidden="true"></div>
+
+  <!-- ============ TITLE ============ -->
+  <section class="page-title-section">
+    <div class="container">
+      <div class="section-head section-head-wide">
+        <h1>World's first agentic <br><span class="text-accent">customer acquisition channel</span><br>for warehouse automation companies</h1>
+        <p>Scale with your pipeline</p>
+      </div>
+      <!-- Audience tabs: main.js sets data-audience on <main>; CSS hides
+           everything marked .audience-leadgen for business development teams -->
+      <div class="audience-tabs" role="group" aria-label="Choose your team" data-audience-tabs>
+        <button type="button" class="audience-tab is-active" data-audience="leadgen" aria-pressed="true">For lead generation &amp; prospecting teams</button>
+        <button type="button" class="audience-tab" data-audience="bd" aria-pressed="false">For business development &amp; partner teams</button>
+      </div>
+      <h2 class="audience-heading audience-leadgen">Your target accounts, your pipeline.</h2>
+      <h2 class="audience-heading audience-bd">Our target accounts, your pipeline.</h2>
+    </div>
+  </section>
+
+  <!-- ============ PRICING ============ -->
+  <section class="pricing-section audience-leadgen" id="pricing">
+    <div class="container">
+      <div class="pricing-toggle" data-pricing-toggle>
+        <button type="button" class="pricing-toggle-btn" data-period="monthly">Monthly</button>
+        <button type="button" class="pricing-toggle-btn is-active" data-period="yearly">Yearly</button>
+      </div>
+      <div class="pricing-cards">
+        <div class="pricing-card">
+          <div class="pricing-card-head">
+            <span class="pricing-plan">Pro</span>
+            <p class="pricing-note">For young teams</p>
+            <div class="pricing-amount" data-pricing-amount>
+              <span class="pricing-amount-prefix">Starts</span>
+              <span class="pricing-amount-variant" data-period="monthly" hidden>$300<span class="period"> /month</span></span>
+              <span class="pricing-amount-variant" data-period="yearly">$250<span class="period"> /month</span></span>
+            </div>
+            <p class="pricing-note pricing-users">20 credits/month</p>
+          </div>
+          <ul class="pricing-features">
+            <li class="pricing-feature-group"><strong>Facility Intelligence</strong></li>
+            <li><span class="check">&check;</span><span class="feature-copy">50 Researched Facilities<span class="pricing-feature-note">Add upto 100 facilities in blocks of 25</span></span></li>
+            <li><span class="check">&check;</span>5 users</li>
+            <li><span class="check">&check;</span>Shows people at each Target Account to reach out to</li>
+            <li class="pricing-feature-group"><strong>Prospecting Copilot</strong></li>
+            <li><span class="check">&check;</span>Virtual Territory Recon</li>
+            <li><span class="check">&check;</span>Unlimited 1:1 outreach</li>
+            <li><span class="check">&check;</span>Personalise messaging to each Target Account</li>
+            <li class="pricing-feature-group"><strong>Pipeline Intelligence</strong></li>
+            <li><span class="check">&check;</span>10 Ideal Facility Profiles</li>
+            <li><span class="check">&check;</span>1 Solution Profile</li>
+          </ul>
+          <div class="pricing-card-footer">
+            <a href="/free-trial" class="btn btn-light btn-lg pricing-cta btn-cta-trial">Start Free Trial</a>
+            <p class="pricing-note">5 target facilities. 7 days. Pro plan</p>
+          </div>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-card-head">
+            <span class="pricing-plan">Teams</span>
+            <p class="pricing-note">For growing teams</p>
+            <div class="pricing-amount" data-pricing-amount>
+              <span class="pricing-amount-prefix">Starts</span>
+              <span class="pricing-amount-variant" data-period="monthly" hidden>$1000<span class="period"> /month</span></span>
+              <span class="pricing-amount-variant" data-period="yearly">$950<span class="period"> /month</span></span>
+            </div>
+            <p class="pricing-note pricing-users">100 credits/month</p>
+          </div>
+          <ul class="pricing-features">
+            <li class="pricing-feature-group"><strong>Facility Intelligence</strong></li>
+            <li><span class="check">&check;</span><span class="feature-copy">150 Researched Facilities<span class="pricing-feature-note">Add upto 400 facilities in blocks of 25</span></span></li>
+            <li><span class="check">&check;</span>15 users</li>
+            <li><span class="check">&check;</span>Recommends right people to reach out to at the account</li>
+            <li class="pricing-feature-group"><strong>Prospecting Copilot</strong></li>
+            <li><span class="check">&check;</span>Virtual Territory Recon</li>
+            <li><span class="check">&check;</span>Unlimited 1:1 outreach</li>
+            <li><span class="check">&check;</span>Personalise messaging to each Account, Department & Title</li>
+            <li class="pricing-feature-group"><strong>Pipeline Intelligence</strong></li>
+            <li><span class="check">&check;</span>Unlimited Ideal Facility Profiles</li>
+            <li><span class="check">&check;</span>3 Solution Profiles</li>
+            <li><span class="check">&check;</span>Integration to HubSpot</li>
+          </ul>
+          <div class="pricing-card-footer">
+            <a href="/free-trial" class="btn btn-light btn-lg pricing-cta btn-cta-trial">Start Free Trial</a>
+            <p class="pricing-note">5 target facilities. 7 days. Pro plan</p>
+          </div>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-card-head">
+            <span class="pricing-plan">Business</span>
+            <p class="pricing-note">For scaling sales organizations</p>
+            <div class="pricing-amount" data-pricing-amount>
+              <span class="pricing-amount-prefix">Starts</span>
+              <span class="pricing-amount-variant" data-period="monthly" hidden>$2000<span class="period"> /month</span></span>
+              <span class="pricing-amount-variant" data-period="yearly">$1950<span class="period"> /month</span></span>
+            </div>
+            <p class="pricing-note pricing-users">250 credits/month</p>
+          </div>
+          <ul class="pricing-features">
+            <li class="pricing-feature-group"><strong>Facility Intelligence</strong></li>
+            <li><span class="check">&check;</span><span class="feature-copy">500 Researched Facilities<span class="pricing-feature-note">Add upto 500 facilities in blocks of 25</span></span></li>
+            <li><span class="check">&check;</span>Unlimited users</li>
+            <li><span class="check">&check;</span>Maps decision makers across facility, regional offices & HQ</li>
+            <li class="pricing-feature-group"><strong>Prospecting Copilot</strong></li>
+            <li><span class="check">&check;</span>Virtual Territory Recon</li>
+            <li><span class="check">&check;</span>Unlimited 1:many & 1:1 outreach</li>
+            <li><span class="check">&check;</span>Personalise messaging also to Cluster & Area of Influence</li>
+            <li class="pricing-feature-group"><strong>Pipeline Intelligence</strong></li>
+            <li><span class="check">&check;</span>Unlimited Ideal Facility Profiles</li>
+            <li><span class="check">&check;</span>10 Solution Profiles</li>
+            <li><span class="check">&check;</span>Custom Integrations</li>
+          </ul>
+          <div class="pricing-card-footer">
+            <a href="/free-trial" class="btn btn-light btn-lg pricing-cta btn-cta-trial">Start Free Trial</a>
+            <p class="pricing-note">5 target facilities. 7 days. Pro plan</p>
+          </div>
+        </div>
+      </div>
+      <div class="pricing-card pricing-card-wide">
+        <span class="pricing-plan">Starter</span>
+        <div class="pricing-wide-body">
+          <div class="pricing-wide-intro">
+            <h3 class="pricing-wide-title">For early stage startups and solo GTM teams</h3>
+            <p class="pricing-wide-desc">We are a startup too, we understand your pain</p>
+            <div class="pricing-amount">$150<span class="period"> /month</span></div>
+            <p class="pricing-note pricing-users">2 users</p>
+          </div>
+          <ul class="pricing-features">
+            <li class="pricing-feature-group"><strong>Facility Intelligence</strong></li>
+            <li><span class="check">&check;</span>20 Researched Facilities</li>
+            <li class="pricing-feature-group"><strong>Prospecting Copilot</strong></li>
+            <li><span class="check">&check;</span>Virtual Territory Recon</li>
+            <li><span class="check">&check;</span>Unlimited 1:1 outreach</li>
+            <li><span class="check">&check;</span>Target account level personalization</li>
+            <li class="pricing-feature-group"><strong>Pipeline Intelligence</strong></li>
+            <li><span class="check">&check;</span>10 Ideal Facility Profiles</li>
+            <li><span class="check">&check;</span>1 Solution Profile</li>
+          </ul>
+          <div class="pricing-card-footer">
+            <a href="/free-trial" class="btn btn-light btn-lg pricing-cta btn-cta-trial">Start Free Trial</a>
+            <p class="pricing-note">5 target facilities. 7 days. Pro plan. Automatically downgrades to Starter after free trial</p>
+          </div>
+        </div>
+      </div>
+    
+
+      <div class="plans-include">
+        <h3 class="plans-include-title">All plans include</h3>
+        <ul class="plans-include-grid">
+          <li class="plans-include-tile">
+            <h4>Collaboration</h4>
+            <p>Seamlessly collaborate with warehouse operators, your teams or even external 3rd parties.</p>
+          </li>
+          <li class="plans-include-tile">
+            <h4>Market Watch</h4>
+            <p>Stay updated on latest developments and news about facilities &amp; accounts you track and around you.</p>
+          </li>
+          <li class="plans-include-tile">
+            <h4>Ask Automatisor</h4>
+            <p>Your personal assistant trained on warehousing operations, automation &amp; pipeline building.</p>
+          </li>
+          <li class="plans-include-tile">
+            <h4>Refresh Research</h4>
+            <p>Automatic 90 day refresh on facility research ensuring you always work on the latest signals</p>
+          </li>
+        </ul>
+      </div>
+
+      <p class="pricing-compare-link"><a href="/features-comparison">Compare all plans in detail &rarr;</a></p>
+    </div>
+
+  </section>
+
+
+  <!-- ============ PARTNER PLANS (business development & partner teams tab) ============ -->
+  <section class="pricing-section audience-bd" id="partner-plans">
+    <div class="container">
+      <div class="pricing-cards pricing-cards-two">
+        <div class="pricing-card">
+          <div class="pricing-card-head">
+            <span class="pricing-plan">Referral Partner</span>
+          </div>
+          <ul class="pricing-features">
+            <li><span class="check">&check;</span>Up to 5 confirmed site visits per quarter at facilities that are ideal and ready for your solution</li>
+            <li><span class="check">&check;</span>Facility research + Ask Automatisor for confirmed site visits</li>
+            <li><span class="check">&check;</span>Access to Automatisor platform</li>
+          </ul>
+          <div class="pricing-card-footer">
+            <a href="/demo" class="btn btn-light btn-lg pricing-cta">Talk to us</a>
+          </div>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-card-head">
+            <span class="pricing-plan">Preferred Partner</span>
+          </div>
+          <ul class="pricing-features">
+            <li class="pricing-feature-group"><strong>Everything in Referral Partner, plus</strong></li>
+            <li><span class="check">&check;</span>Uncapped site visits</li>
+            <li><span class="check">&check;</span>Partner co-marketing</li>
+            <li><span class="check">&check;</span>Priority access to opportunities</li>
+            <li><span class="check">&check;</span>Build your non-direct GTM motions</li>
+          </ul>
+          <div class="pricing-card-footer">
+            <a href="/demo" class="btn btn-light btn-lg pricing-cta">Talk to us</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ADD-ONS ============ -->
+  <section class="addons-section" id="add-ons">
+    <div class="container">
+      <div class="section-head section-head-center">
+        <h2>Add-ons</h2>
+        <p>Extend the power of Automatisor with value add-ons. Add to any plan. Each add-on has three options for varying needs - Try Once, On Demand, Always On</p>
+      </div>
+      <div class="compare-table-wrap">
+        <table class="compare-table stack-table">
+          <thead>
+            <tr>
+              <th>Add-on</th>
+              <th><span class="addon-plan-head"><span class="addon-plan-name">Try Once</span><span class="addon-plan-desc">Evaluate add-on before you decide</span></span></th>
+              <th><span class="addon-plan-head"><span class="addon-plan-name">On Demand</span><span class="addon-plan-desc">Fill a shortfall or get a quick boost</span></span></th>
+              <th><span class="addon-plan-head"><span class="addon-plan-name">Always On</span><span class="addon-plan-desc">Consistent, fully managed outcomes</span></span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="audience-leadgen"><td><span class="compare-feature-cell"><span class="compare-feature-name">Forward Deployed Pipeline Desk</span><span class="compare-feature-desc">Automatisor deploys in-house warehousing GTM experts to do heavy lifting for you - work through target facilites, evaluate signals, draft prospecting plans, orchestrate decisions with your teams & run outreach on your behalf. Allows your teams to spend time on high-value activities <br><br>Collaborate on your Slack/ Teams</span></span></td><td data-label="Try Once"><span class="compare-value">10 facility pack</span></td><td data-label="On Demand"><span class="compare-value">10 facility pack</span></td><td data-label="Always On"><span class="compare-value"><a href="/demo" class="btn btn-dark btn-lg pricing-cta">Talk to us</a></span></td></tr>
+            <tr class="audience-leadgen"><td><span class="compare-feature-cell"><span class="compare-feature-name">Hunt in-market facilities</span><span class="compare-feature-desc">Automatisor discovers facilities that show active signals of needing your specific solutions to freshen your pipeline.<br><br>Monitor free for 90 days, keep the ones you want as target facilities</span></span></td><td data-label="Try Once"><span class="compare-value">10 facility pack</span></td><td data-label="On Demand"><span class="compare-value">10 facility pack</span></td><td data-label="Always On"><span class="compare-value"><a href="/demo" class="btn btn-dark btn-lg pricing-cta">Talk to us</a></span></td></tr>
+            <tr class="audience-leadgen"><td><span class="compare-feature-cell"><span class="compare-feature-name">Book meetings with good-fits</span><span class="compare-feature-desc">Automatisor books meetings with key people at target accounts that show active signals of needing your specific solutions<br><br> A brief before every meeting, with the right to decline. Meetings that don't meet our qualification critieria are free</span></span></td><td data-label="Try Once"><span class="compare-value">5 meetings pack</span></td><td data-label="On Demand"><span class="compare-value">5 meetings pack</span></td><td data-label="Always On"><span class="compare-value"><a href="/demo" class="btn btn-dark btn-lg pricing-cta">Talk to us</a></span></td></tr>
+            <tr><td><span class="compare-feature-cell"><span class="compare-feature-name">Conduct on-site assessments</span><span class="compare-feature-desc">Automatisor conducts an on-site assessment of a warehousing facility, interviews site teams and submits an industrial engineering report of its operations<br><br> A brief before the site visit. Videos, photos, data, analysis and expert consultation after. Assessments that don't meet our qualification critieria are revised for free</span></span></td><td data-label="Try Once"><span class="compare-value">1 facility assessment pack</span></td><td data-label="On Demand"><span class="compare-value">1 facility assessment pack</span></td><td data-label="Always On"><span class="compare-value"><a href="/demo" class="btn btn-dark btn-lg pricing-cta">Talk to us</a></span></td></tr>
+            <tr><td><span class="compare-feature-cell"><span class="compare-feature-name">Facility Data Prep</span><span class="compare-feature-desc">Automatisor turns a site's raw data into clean, standardized, analysis-ready datasets in hours, not weeks. <br><br>You get clean, standardized, export-ready data complete with a data inventory list, quality report, operational profiles, digitized layouts & an assumptions log. Ask Automatisor for inferences on your data</span></span></td><td data-label="Try Once"><span class="compare-value">1 facility pack</span></td><td data-label="On Demand"><span class="compare-value">1 facility pack</span></td><td data-label="Always On"><span class="compare-value"><a href="/demo" class="btn btn-dark btn-lg pricing-cta">Talk to us</a></span></td></tr>          
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXTRAS ============ -->
+  <section class="addons-section audience-leadgen" id="extras">
+    <div class="container">
+      <div class="section-head section-head-center">
+        <h2>Extras</h2>
+        <p>Go beyond your plan's limits whenever you need to. 1 credit = $1. Every plan includes monthly credits.</p>
+      </div>
+      <div class="compare-table-wrap">
+        <table class="compare-table stack-table">
+          <thead>
+            <tr>
+              <th>Action</th>
+              <th>Cost</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="compare-feature-cell"><span class="compare-feature-name">Refresh Now</span><span class="compare-feature-desc">An immediate, full research update on one facility before an important call.</span></span></td><td data-label="Cost"><span class="compare-value">10 credits</span></td></tr>
+            <tr><td><span class="compare-feature-cell"><span class="compare-feature-name">Extra Target Facility</span><span class="compare-feature-desc">Add an extra target facility to your pipeline over and above your plan's limit.</span></span></td><td data-label="Cost"><span class="compare-value">10 credits /month</span></td></tr>
+            <tr><td><span class="compare-feature-cell"><span class="compare-feature-name">Extra Target Account</span><span class="compare-feature-desc">Add an extra target account to your pipeline over and above your plan's limit.</span></span></td><td data-label="Cost"><span class="compare-value">10 credits /month</span></td></tr>
+            <tr><td><span class="compare-feature-cell"><span class="compare-feature-name">Email Unlock</span><span class="compare-feature-desc">Unlock the email address of a target contact. Refunded if not found.</span></span></td><td data-label="Cost"><span class="compare-value">2 credits</span></td></tr>
+            <tr><td><span class="compare-feature-cell"><span class="compare-feature-name">Phone Unlock</span><span class="compare-feature-desc">Unlock the phone number of a target contact. Refunded if not found.</span></span></td><td data-label="Cost"><span class="compare-value">10 credits</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BUILD MY PIPELINE BANNER ============ -->
+  <section class="pipeline-banner-section audience-leadgen">
+    <div class="container">
+      <div class="pipeline-banner">
+        <h2>Tailored plans for Enterprise needs</h2>
+        <p>Account Based Marketing, Account specific landing pages, Intent signals from 3rd party tools, custom integrations to your pipeline generation stack, service provider portals, Native MCP server and more.</p>
+        <a href="/demo" class="btn btn-light btn-lg">Talk to us</a>
+      </div>
+    </div>
+  </section>
+
+   ============ TESTIMONIALS ============
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-head section-head-center">
+        <div class="tag-pill"><span class="dot"></span>Testimonials</div>
+        <h2>Loved by acquisition teams</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <p class="testimonial-quote">It’s a lot of disparate information out there to try to cull that and Automatisor provides that in a manner so that it can be consumable as well as actionable.</p>
+          <div class="testimonial-person">
+            <span class="testimonial-avatar">R</span>
+            <div>
+              <div class="testimonial-role">Co-Founder,Warehouse Orchestration Provider</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p class="testimonial-quote">Instead of going through all the 10-Ks, press releases and everything manually, Automatisor is able to shortcut that into an ABM campaign.</p>
+          <div class="testimonial-person">
+            <span class="testimonial-avatar">J</span>
+            <div>
+              <div class="testimonial-role">VP of Sales, Warehouse Robotics Provider</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p class="testimonial-quote">I have a 1,000 page long Claude ongoing chat trying to find ICP, trying to refine it. It’s just a pain… This is really helpful to use, to really give a lot more context on the outreach. I wish I would have had this years ago. It would have saved a lot of time.</p>
+          <div class="testimonial-person">
+            <span class="testimonial-avatar">M</span>
+            <div>
+              <div class="testimonial-role">Account Executive, Warehouse Robotics Provider</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURE COMPARISON ============ 
+  <section class="compare-section">
+    <div class="container">
+      <div class="section-head section-head-center">
+        <div class="tag-pill"><span class="dot"></span>What's Included</div>
+        <h2>Compare Features</h2>
+        <p>Simple, transparent plans that scales with your pipeline</p>
+      </div>
+      <div class="compare-table-wrap">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th>Capabilities</th>
+              <th><span class="compare-plan-head"><span class="compare-plan-name">Pro</span><a href="/free-trial" class="btn btn-dark btn-sm btn-cta-trial">Start Free Trial</a></span></th>
+              <th><span class="compare-plan-head"><span class="compare-plan-name">Teams</span><a href="/demo" class="btn btn-dark btn-sm">Talk to us</a></span></th>
+              <th><span class="compare-plan-head"><span class="compare-plan-name">Enterprise</span><a href="/demo" class="btn btn-dark btn-sm">Talk to us</a></span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="group-row"><td colspan="4"><span class="group-row-body"><span class="group-row-title-row"><span class="group-row-title">Facility Intelligence</span></span><span class="group-row-desc">Uncover high potential revenue opportunites</span></span></td></tr>
+            <tr><td><span class="compare-feature-cell"><span class="compare-feature-name">Account Sense</span><span class="compare-feature-desc">Researches and profiles target accounts into Strategic, Key & Territory</span></span></td><td><span class="compare-check"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.5 6.3l2.4 2.4 4.6-5.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td><td><span class="compare-check"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.5 6.3l2.4 2.4 4.6-5.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td><td><span class="compare-check"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.5 6.3l2.4 2.4 4.6-5.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td></tr>
+            <tr><td><span class="compare-feature-cell"><span class="compare-feature-name">Facility Sense</span><span class="compare-feature-desc">Discovers facilities of your target accounts & does deep research on them - uncovering facility level signals of automation need across operations, labor, inventory, infrastructure, regulatory, financials. Refreshes periodically to ensure freshness & accuracy</span></span></td><td><span class="compare-check"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.5 6.3l2.4 2.4 4.6-5.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td><td><span class="compare-check"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.5 6.3l2.4 2.4 4.6-5.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td><td><span class="compare-value">Proactively shortlists good-fit facilities using both facility intelligence & intent signals</span></td></tr>
+            <tr><td><span class="compare-feature-cell"><span class="compare-feature-name">People Sense</span><span class="compare-feature-desc">Recommends the right people to reach out to. It classifies them on department, seniority and whether they are at a facility, regional office or HQ</span></span></td><td><span class="compare-cross"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.7 2.7l6.6 6.6M9.3 2.7l-6.6 6.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></td><td><span class="compare-check"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.5 6.3l2.4 2.4 4.6-5.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td><td><span class="compare-value">Auto-classifies people to whether they are at a faciltiy, regional office or at HQ</span></td></tr>
+            <tr class="group-row"><td colspan="4"><span class="group-row-body"><span class="group-row-title-row"><span class="group-row-title">Prospecting Copilot</span></span><span class="group-row-desc">Automatically build your deal pipeline</span></span></td></tr>
+            <tr><td><span class="compare-feature-cell"><span class="compare-feature-name">Discover</span><span class="compare-feature-desc">Sources warehousing facilities to build your funnel</span></span></td><td><span class="compare-value">Basic</span></td><td><span class="compare-value">Advanced</span></td><td><span class="compare-value">Advanced</span></td></tr>
+            <tr><td><span class="compare-feature-cell"><span class="compare-feature-name">Qualify</span><span class="compare-feature-desc">Qualifies target facilities against multiple 'Ideal Facility Profiles'. Allows you to find - “Fulfilment sites with each picking operations spanning 200k+ sq.ft and running 2 or more shifts”</span></span></td><td><span class="compare-check"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.5 6.3l2.4 2.4 4.6-5.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td><td><span class="compare-check"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.5 6.3l2.4 2.4 4.6-5.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td><td><span class="compare-value">Add Intent signals to qualification criteria</span></td></tr>
+            <tr><td><span class="compare-feature-cell"><span class="compare-feature-name">Prospect</span><span class="compare-feature-desc">Create highly personalised outreach campaigns. Execute 1:1 ABM campaigns with multivariate messaging strategies within 10 mins. Outreach on Email, Linkedin or calls</span></span></td><td><span class="compare-value">Unlimited 1:1 campaigns.<br><br>Personalize messaging to Account</span></td><td><span class="compare-value">Unlimited 1:1 campaigns.<br><br>Personalize messaging to Account, Dept, Title</span></td><td><span class="compare-value">Unlimited 1:Multiple & 1:1 campaigns with Smart Chaining.<br><br>Personalize messaging to Cluster, Account, Dept, Title, Area of Influence (Facility, Regional office, HQ) & to each individual</span></td></tr>
+            <tr class="group-row"><td colspan="4"><span class="group-row-body"><span class="group-row-title-row"><span class="group-row-title">Pipeline Intelligence</span></span><span class="group-row-desc">Scale deal quality</span></span></td></tr>
+            <tr><td><span class="compare-feature-cell"><span class="compare-feature-name">Ideal Facility Profile</span><span class="compare-feature-desc">Defines what a good-fit facility for you looks like & finds them</span></span></td><td><span class="compare-value">10 Profiles</span></td><td><span class="compare-value">Unlimited</span></td><td><span class="compare-value">Unlimited</span></td></tr>
+            <tr><td><span class="compare-feature-cell"><span class="compare-feature-name">Solution Portfolio</span><span class="compare-feature-desc">Analyses your solutions to recommend good-fits, insert success stories into campaigns & personify brand tone</span></span></td><td><span class="compare-value">1 Solution</span></td><td><span class="compare-value">3 Solutions</span></td><td><span class="compare-value">Unlimited</span></td></tr>
+            <tr><td><span class="compare-feature-cell"><span class="compare-feature-name-row"><span class="compare-feature-name">Pipeline Desk</span><span class="feature-tag feature-tag-soon">Coming Soon</span></span><span class="compare-feature-desc">Recommends actions to build your pipeline. Your personal prospecting coach. Always on - 24x7</span></span></td><td><span class="compare-check"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.5 6.3l2.4 2.4 4.6-5.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td><td><span class="compare-check"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.5 6.3l2.4 2.4 4.6-5.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td><td><span class="compare-check"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.5 6.3l2.4 2.4 4.6-5.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td></tr>
+            <tr><td><span class="compare-feature-cell"><span class="compare-feature-name">AI Credits</span><span class="compare-feature-desc">'Ask Automatisor' any question about your target accounts or facilities and get instant actionable recommendations and deep dives.</span></span></td><td><span class="compare-value">Unlimited</span></td><td><span class="compare-value">Unlimited</span></td><td><span class="compare-value">Unlimited</span></td></tr>
+            <tr class="group-row"><td colspan="4"><span class="group-row-body"><span class="group-row-title-row"><span class="group-row-title">Integrations</span></span><span class="group-row-desc">Extend the power of Automatisor with tools already in your prospecting workflow</span></span></td></tr>
+            <tr><td><span class="compare-feature-cell"><span class="compare-feature-name">CRMs</span></span></td><td><span class="compare-cross"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.7 2.7l6.6 6.6M9.3 2.7l-6.6 6.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></td><td><span class="compare-value">HubSpot</span></td><td rowspan="6" class="compare-enterprise-cell"><span class="compare-enterprise-cta"><span class="compare-value">Custom integrations to your existing stack</span><a href="/demo" class="btn btn-dark btn-sm">Talk to us</a></span></td></tr>
+            <tr><td><span class="compare-feature-cell"><span class="compare-feature-name">List building</span></span></td><td><span class="compare-cross"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.7 2.7l6.6 6.6M9.3 2.7l-6.6 6.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></td><td><span class="compare-value">Apollo via MCP</span></td></tr>
+            <tr><td><span class="compare-feature-cell"><span class="compare-feature-name">Contact Enrichment</span></span></td><td><span class="compare-cross"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.7 2.7l6.6 6.6M9.3 2.7l-6.6 6.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></td><td><span class="compare-value">Apollo, FullEnrich</span></td></tr>
+            <tr><td><span class="compare-feature-cell"><span class="compare-feature-name">Email Delivery</span></span></td><td><span class="compare-value">SmartLead, Instantly</span></td><td><span class="compare-value">SmartLead, Instantly, HubSpot</span></td></tr>
+            <tr><td><span class="compare-feature-cell"><span class="compare-feature-name">Linkedin Outreach</span></span></td><td><span class="compare-cross"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.7 2.7l6.6 6.6M9.3 2.7l-6.6 6.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></td><td><span class="compare-value">HeyReach</span></td></tr>
+            <tr><td><span class="compare-feature-cell"><span class="compare-feature-name">Calling</span></span></td><td><span class="compare-cross"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.7 2.7l6.6 6.6M9.3 2.7l-6.6 6.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></td><td><span class="compare-value">Gong</span></td></tr>
+            <tr><td><span class="compare-feature-cell"><span class="compare-feature-name">Intent Signals</span><span class="compare-feature-desc">Known champion movement, keyword searches, website visitors, chat conversations, event attendance, engament on marketing material - success stories, white papers, RoI calculators etc</span></span></td><td><span class="compare-cross"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.7 2.7l6.6 6.6M9.3 2.7l-6.6 6.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></td><td><span class="compare-cross"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.7 2.7l6.6 6.6M9.3 2.7l-6.6 6.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></td><td><span class="compare-check"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.5 6.3l2.4 2.4 4.6-5.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td></tr>
+            <tr><td><span class="compare-feature-cell"><span class="compare-feature-name">Native MCP Server</span><span class="compare-feature-desc">Bring the power of Automatisor into your already successful workflows & approved tooling.</span></span></td><td><span class="compare-cross"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.7 2.7l6.6 6.6M9.3 2.7l-6.6 6.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></td><td><span class="compare-cross"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.7 2.7l6.6 6.6M9.3 2.7l-6.6 6.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></td><td><span class="compare-check"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.5 6.3l2.4 2.4 4.6-5.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- ============ FAQ ============ -->
+  <section class="faq-section">
+    <div class="container">
+      <div class="faq-layout">
+        <div class="faq-heading">
+          <h2>Frequently asked questions</h2>
+        </div>
+        <div class="faq-list" data-faq-list>
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-answer-1">
+            What is Facility Intelligence?
+            <svg class="chevron" width="12" height="7" viewBox="0 0 12 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="faq-answer" id="faq-answer-1" hidden>
+             Buying decisions for technically complex solutions like Material handling or warehouse automation rarely originate in the board room. They show up as problems on the warehousing floor much earlier and leave digital breadcrumbs. Automatisor does a deep research on each facility to uncover these breadcrumbs and convert them into insights about its operations, labor, inventory, infrastructure, financial & regulatory aspects. It gathers 200+ unique insights at a facility level from 20+ pre-vetted and validated data sources. It also periodically refreshes it to ensure the right, recent and relevant ground truth is available to you.          </div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-answer-2">
+            What is an Ideal Facility Profile?
+            <svg class="chevron" width="12" height="7" viewBox="0 0 12 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="faq-answer" id="faq-answer-2" hidden>
+          An Ideal Facility Profile describes the warehousing facility that has the operational conditions to make it a good fit for your specific products or services. For ex: “Fulfilment sites with each picking operations spanning 200k+ sq.ft and running 2 or more shifts”. It does not describe people unlike the Ideal Customer Profile (ICP). 
+          </div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-answer-6">
+            Which Go-to-Market motions can Automatisor enable?
+            <svg class="chevron" width="12" height="7" viewBox="0 0 12 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="faq-answer" id="faq-answer-6" hidden>
+          Automatisor adapts to however your business goes to market, the underlying intelligence stays the same; what changes is who acts on it.<br><br><strong>Direct Sales</strong><br>Your own revenue teams get facility intelligence, fit-matching, and outreach plans built around your accounts directly. Discovering, qualifying, and prospecting warehouses your reps own end-to-end.<br><br><strong>Channel Partners</strong><br>Equip your partners with the same fit-matched, evidence-backed facility intelligence you'd use internally, so they prioritize the right accounts in their territory instead of guessing at your ICP from a spec sheet.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-answer-3">
+            What counts as a 'chargeable' warehousing facility in the plan?
+            <svg class="chevron" width="12" height="7" viewBox="0 0 12 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="faq-answer" id="faq-answer-3" hidden>
+            A facility for which Automatisor can successfully gather Facility Intelligence will be counted as chargeable towards your plan’s limits. If Automatisor fails, you are not charged. Simple.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-answer-4">
+            What can I do on the 7-day free trial?
+            <svg class="chevron" width="12" height="7" viewBox="0 0 12 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="faq-answer" id="faq-answer-4" hidden>
+            You can discover warehouses that match a criteria and are around a location (eg: Distribution centers near McDonaugh, GA). You can request Automatisor to research them. Automatisor helps you decide whether it would be a good fit for your specific offerings and prepare you to target them. You can then create highly personalised 1:1 outreach campaigns and personalise messaging to the account using facility intelligence. Automatisor gives you a couple of real, fully researched warehousing sites for you to play around with. You can add up to 5 warehousing facilities of your own to start building your deal pipeline.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-answer-5">
+            Do you offer custom plans for larger teams?
+            <svg class="chevron" width="12" height="7" viewBox="0 0 12 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="faq-answer" id="faq-answer-5" hidden>
+            Yes, we work with organizations having multiple revenue teams - ABM marketing, business development, strategic account manager, account executives and even 3rd party BD teams. We enable comprehensive ABM and outreach motions to boost your lead generation efforts. <a href="/demo">Talk to us</a> to learn more.          </div>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <%- include('partials/engine-section', {
+    engineHeading: 'Scale warehouse acquisition with Facility Intelligence',
+    engineParagraph: "Which warehouse opportunity do you definitely want to close? <br><br>Identify warehouses worth pursuing, uncover why they are strong automation candidates and prepare for discovery. <br><br> No obligations, no credit card.",
+    engineCtaHref: '/free-trial',
+    engineCtaText: 'Start Free Trial'
+  }) %>
+
+</main>
+
+<%- include('partials/footer') %>
+
+<script src="/js/main.js"></script>
+</body>
+</html>
