@@ -3093,3 +3093,22 @@ main:not([data-audience="bd"]) .audience-bd { display: none; }
   .pricing-card[data-highlight-stops].is-highlighted { animation: none; }
 }
 .pricing-footnote { margin-top: -14px; margin-bottom: 6px; font-size: 11px; line-height: 1.3; color: var(--light-panel-text-sub); opacity: 0.85; }
+
+/* "Guarantee" ribbon pinned to the top-right corner of a promise box */
+.pricing-promise.has-ribbon { position: relative; }
+.promise-ribbon {
+  position: absolute;
+  top: -13px;
+  right: -12px;
+  padding: 4px 16px 4px 10px;
+  background: var(--brand-navy);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  /* notched tail on the right */
+  clip-path: polygon(0 0, 100% 0, calc(100% - 8px) 50%, 100% 100%, 0 100%);
+}
